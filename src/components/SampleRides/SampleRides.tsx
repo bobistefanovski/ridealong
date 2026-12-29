@@ -22,8 +22,8 @@ export function SampleRides() {
             </div>
             <span className={styles.seats}>
               {ride.seatsLeft === 0
-                 ? 'Full'
-                 : ride.seatsLeft === 1
+                ? 'Full'
+                : ride.seatsLeft === 1
                   ? '1 seat available'
                   : `${ride.seatsLeft} seats available`}
             </span>
