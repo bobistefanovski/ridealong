@@ -20,13 +20,13 @@ export function SampleRides() {
                 {ride.driver} · {ride.rating.toFixed(1)} ★
               </p>
             </div>
-             <span className={styles.seats}>
-                {ride.seatsLeft === 0
+            <span className={styles.seats}>
+              {ride.seatsLeft === 0
                 ? 'Full'
                 : ride.seatsLeft === 1
-                ? '1 seat available'
-                : `${ride.seatsLeft} seats available`}
-             </span>
+                  ? '1 seat available'
+                  : `${ride.seatsLeft} seats available`}
+            </span>
           </li>
         ))}
       </ul>
